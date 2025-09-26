@@ -1,0 +1,6 @@
+Flask==3.0.3
+pymongo==4.9.2
+dnspython==2.7.0          # required for MongoDB Atlas SRV connection strings
+netCDF4==1.7.1.post2
+numpy==2.1.1
+Werkzeug==3.0.4
